@@ -1,0 +1,9 @@
+/tmp/pi13/.venv/lib/python3.12/site-packages/_pytest/config/__init__.py:328: PluggyTeardownRaisedWarning: A plugin raised an exception during an old-style hookwrapper teardown.
+Plugin: helpconfig, Hook: pytest_cmdline_parse
+UsageError: usage: __main__.py [options] [file_or_dir] [file_or_dir] [...]
+__main__.py: error: argument --cov-fail-under: Your desire for over-achievement is admirable but misplaced. The maximum value is 100. Perhaps write more integration tests?
+For more information see https://pluggy.readthedocs.io/en/stable/api_reference.html#pluggy.PluggyTeardownRaisedWarning
+  config = pluginmanager.hook.pytest_cmdline_parse(
+ERROR: usage: __main__.py [options] [file_or_dir] [file_or_dir] [...]
+__main__.py: error: argument --cov-fail-under: Your desire for over-achievement is admirable but misplaced. The maximum value is 100. Perhaps write more integration tests?
+

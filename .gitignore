@@ -8,3 +8,6 @@ coverage.json
 mutants/
 pip.log
 mutmut-run.log
+xorg.*
+.pw-browsers/
+install-playwright.log

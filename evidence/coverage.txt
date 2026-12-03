@@ -1,0 +1,22 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.16, pytest-7.4.0, pluggy-1.7.0
+rootdir: /tmp/pi13
+plugins: cov-4.1.0, platformdirs-4.14.9, anyio-4.14.2
+collected 44 items
+
+tests/test_discounts.py .................                                [ 38%]
+tests/test_shipping.py ...........................                       [100%]
+
+---------- coverage: platform linux, python 3.12.16-final-0 ----------
+Name               Stmts   Miss  Cover   Missing
+------------------------------------------------
+app/__init__.py        0      0   100%
+app/discounts.py      27      0   100%
+------------------------------------------------
+TOTAL                 27      0   100%
+Coverage HTML written to dir htmlcov
+Coverage JSON written to file coverage.json
+
+Required test coverage of 80% reached. Total coverage: 100.00%
+
+============================== 44 passed in 0.06s ==============================

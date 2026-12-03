@@ -1,0 +1,19 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.16, pytest-7.4.0, pluggy-1.7.0
+rootdir: /tmp/pi13
+plugins: cov-4.1.0, platformdirs-4.14.9, anyio-4.14.2
+collected 44 items / 43 deselected / 1 selected
+
+tests/test_discounts.py .                                                [100%]
+
+---------- coverage: platform linux, python 3.12.16-final-0 ----------
+Name               Stmts   Miss  Cover   Missing
+------------------------------------------------
+app/__init__.py        0      0   100%
+app/discounts.py      27     18    33%   11, 15-20, 23, 30-43
+------------------------------------------------
+TOTAL                 27     18    33%
+
+FAIL Required test coverage of 100% not reached. Total coverage: 33.33%
+
+======================= 1 passed, 43 deselected in 0.03s =======================

@@ -23,3 +23,25 @@ def calculate_discount(amount: float, is_vip: bool) -> float:
         discount += 5
 
     return _cap_discount(discount)
+
+
+def calculate_shipping(weight: float, region: str, is_express: bool) -> float:
+    """Рассчитать доставку в условных рублях по тарифам из README."""
+    if weight <= 0:
+        raise ValueError("Вес должен быть положительным")
+    if weight < 5:
+        base = 100
+    elif weight <= 20:
+        base = 250
+    else:
+        base = 500
+
+    regional_fees = {"local": 0, "country": 80, "international": 250}
+    if region not in regional_fees:
+        raise ValueError("Неизвестный регион доставки")
+
+    return base + regional_fees[region] + (150 if is_express else 0)
+
+
+if __name__ == "__main__":  # pragma: no cover
+    print(calculate_discount(6000, True))

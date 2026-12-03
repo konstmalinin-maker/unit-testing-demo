@@ -7,3 +7,4 @@ htmlcov/
 coverage.json
 mutants/
 pip.log
+mutmut-run.log

@@ -25,7 +25,7 @@ def test_shipping_combinations(mass, zone, speed):
     )
 
 
-@pytest.mark.parametrize("weight,expected", [(4.99, 100), (5, 250), (20, 250), (20.01, 500)])
+@pytest.mark.parametrize("weight,expected", [(0.01, 100), (1, 100), (4.99, 100), (5, 250), (20, 250), (20.01, 500)])
 def test_shipping_boundaries(weight, expected):
     assert calculate_shipping(weight, "local", False) == expected
 
